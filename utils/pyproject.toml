@@ -12,6 +12,9 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.8",
     "ty>=0.0.112",
+	"pytest-ruff",
+	"pytest-ty",
+	"pytest-cov",
 ]
 
 [tool.ruff]
@@ -21,4 +24,4 @@ line-length = 120
 ignore = ["BLE001", "DTZ005"]
 
 [tool.pytest]
-addopts = ["--doctest-modules"]
+addopts = ["--doctest-modules", "--cov", "--ty", "--ruff", "--ruff-format"]
