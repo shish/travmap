@@ -1,4 +1,4 @@
-FROM dunglas/frankenphp:1.14.0-php8.5-trixie
+FROM dunglas/frankenphp:1.14.3-php8.5-trixie
 HEALTHCHECK --start-period=30s --start-interval=5s --interval=5m --timeout=3s \
     CMD curl --fail http://127.0.0.1:80/ || exit 1
 VOLUME /data
